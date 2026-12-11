@@ -1,29 +1,83 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-81D6829LG0"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-81D6829LG0"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-81D6829LG0');
+  </script>
 
-  gtag('config', 'G-81D6829LG0');
-</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Multitwine: Multi-Object Compositing with Text and Layout Control</title>
+  <meta name="description" content="Multitwine is the first generative model for simultaneous multi-object compositing, guided by text and layout. It enables complex interactions and autonomous prop generation for realistic scenes.">
+  <meta name="keywords" content="Machine Learning, John Collomosse, Andrew Gilbert, Computer Vision, Image Processing, Generative Models, Image Synthesis, Image Generation, Text to Image Generation, Multi-Object Compositing, Layout Control, 3D Understanding, Action Recognition, Depth Maps, RGB Features, Video Analysis">
+  <meta name="author" content="Gemma C Tarrés, Zhe Lin, Zhifei Zhang, He Zhang, Andrew Gilbert, John Collomosse, Soo Ye Kim">
+  <link rel="canonical" href="https://andrewjohngilbert.github.io/multitwine/">
 
-<script type="application/ld+json">
+  <!-- Sharing previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://andrewjohngilbert.github.io/multitwine/">
+  <meta property="og:title" content="Multitwine: Multi-Object Compositing with Text and Layout Control">
+  <meta property="og:description" content="Multitwine is the first generative model for simultaneous multi-object compositing, guided by text and layout. It enables complex interactions and autonomous prop generation for realistic scenes.">
+  <meta property="og:image" content="https://andrewjohngilbert.github.io/multitwine/assets/mutitwine_teaser.jpg">
+  <meta property="og:image:width" content="2638">
+  <meta property="og:image:height" content="1297">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Multitwine: Multi-Object Compositing with Text and Layout Control">
+  <meta name="twitter:description" content="Multitwine is the first generative model for simultaneous multi-object compositing, guided by text and layout. It enables complex interactions and autonomous prop generation for realistic scenes.">
+  <meta name="twitter:image" content="https://andrewjohngilbert.github.io/multitwine/assets/mutitwine_teaser.jpg">
+
+  <!-- Google Scholar -->
+  <meta name="citation_title" content="Multitwine: Multi-Object Compositing with Text and Layout Control">
+  <meta name="citation_author" content="Gemma C Tarrés">
+  <meta name="citation_author" content="Zhe Lin">
+  <meta name="citation_author" content="Zhifei Zhang">
+  <meta name="citation_author" content="He Zhang">
+  <meta name="citation_author" content="Andrew Gilbert">
+  <meta name="citation_author" content="John Collomosse">
+  <meta name="citation_author" content="Soo Ye Kim">
+  <meta name="citation_publication_date" content="2025">
+  <meta name="citation_conference_title" content="IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)">
+  <meta name="citation_pdf_url" content="https://andrewjohngilbert.github.io/multitwine/assets/Mutitwine_Paper.pdf">
+
+  <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "ScholarlyArticle",
     "name": "Multitwine: Multi-Object Compositing with Text and Layout Control",
     "author": [
-      { "@type": "Person", "name": "Gemma C Tarrés" },
-      { "@type": "Person", "name": "Zhe Lin" },
-      { "@type": "Person", "name": "Zhifei Zhang" },
-      { "@type": "Person", "name": "He Zhang" },
-      { "@type": "Person", "name": "Andrew Gilbert" },
-      { "@type": "Person", "name": "John Collomosse" },
-      { "@type": "Person", "name": "Soo Ye Kim" }
+      {
+        "@type": "Person",
+        "name": "Gemma C Tarrés"
+      },
+      {
+        "@type": "Person",
+        "name": "Zhe Lin"
+      },
+      {
+        "@type": "Person",
+        "name": "Zhifei Zhang"
+      },
+      {
+        "@type": "Person",
+        "name": "He Zhang"
+      },
+      {
+        "@type": "Person",
+        "name": "Andrew Gilbert"
+      },
+      {
+        "@type": "Person",
+        "name": "John Collomosse"
+      },
+      {
+        "@type": "Person",
+        "name": "Soo Ye Kim"
+      }
     ],
     "publisher": "The IEEE/CVF Conference on Computer Vision and Pattern Recognition",
     "datePublished": "2025-05-15",
@@ -31,289 +85,159 @@
   }
   </script>
 
-  <meta charset="utf-8">
-  <!-- Meta tags for social media banners, these should be filled in appropriatly as they are your "business card" -->
-  <!-- Replace the content tag with appropriate information -->
-  <meta name="description" content="Multitwine is the first generative model for simultaneous multi-object compositing, guided by text and layout. It enables complex interactions and autonomous prop generation for realistic scenes."/>
-  <meta property="og:title" content="Multitwine: Multi-Object Compositing with Text and Layout Control"/>
-  <meta property="og:description" content="Multitwine is the first generative model for simultaneous multi-object compositing, guided by text and layout. It enables complex interactions and autonomous prop generation for realistic scenes."/>
-  <meta property="og:url" content="https://andrewjohngilbert.github.io/multitwine/"/>
-  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X630-->
-  <meta property="og:image" content="assets/multitwine_teaser.jpg" />
-  <meta property="og:image:width" content="1200"/>
-  <meta property="og:image:height" content="630"/>
-
-
-  <meta name="twitter:title" content="Multitwine: Multi-Object Compositing with Text and Layout Control">
-  <meta name="twitter:description" content="Multitwine is the first generative model for simultaneous multi-object compositing, guided by text and layout. It enables complex interactions and autonomous prop generation for realistic scenes.">
-  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X600-->
-  <meta name="twitter:image" content="asserts/multitwine_teaser.jpg">
-  <meta name="twitter:card" content="summary_large_image">
-  <!-- Keywords for your paper to be indexed by-->
-  <meta name="keywords" content="Machine Learning, John Collomosse, Andrew Gilbert, Computer Vision, Image Processing, Generative Models, Image Synthesis, Image Generation, Text to Image Generation, Multi-Object Compositing, Layout Control, 3D Understanding, Action Recognition, Depth Maps, RGB Features, Video Analysis">
-  <meta name="author" content="Gemma C Tarrés, Zhe Lin, Zhifei Zhang, H Zhang, Andrew Gilbert, John Collomosse, Soo Ye Kim">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-
-
-  <title>Multitwine: Multi-Object Compositing with Text and Layout Control</title>
-  <link rel="icon" type="image/x-icon" href="static/images/favicon-32x32.png">
-  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
-  rel="stylesheet">
-
+  <link rel="icon" type="image/png" href="static/images/favicon-32x32.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Noto+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
   <link rel="stylesheet" href="static/css/bulma.min.css">
-  <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
-  <link rel="stylesheet" href="static/css/bulma-slider.min.css">
-  <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
-  <link rel="stylesheet"
-  href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  <link rel="stylesheet" href="static/css/index.css">
-
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-  <script src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
+  <link rel="stylesheet" href="static/css/project.css">
   <script defer src="static/js/fontawesome.all.min.js"></script>
-  <script src="static/js/bulma-carousel.min.js"></script>
-  <script src="static/js/bulma-slider.min.js"></script>
-  <script src="static/js/index.js"></script>
+  <script defer src="static/js/project.js"></script>
 </head>
-<body>
+<body class="project-page">
 
+  <div class="site-bar">
+    <div class="site-bar-inner">
+      <a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a>
+      <nav aria-label="Main site">
+        <a href="https://andrewjohngilbert.github.io/research/">Research</a>
+        <a href="https://andrewjohngilbert.github.io/publications/">Publications</a>
+        <a href="https://andrewjohngilbert.github.io/phd/">PhD opportunities</a>
+      </nav>
+    </div>
+  </div>
 
-  <section class="hero">
-    <div class="hero-body">
-      <div class="container is-max-desktop">
-        <div class="columns is-centered">
-          <div class="column has-text-centered">
-            <h1 class="title is-1 publication-title">Multitwine: Multi-Object Compositing with Text and Layout Control</h1>
-            <div class="is-size-5 publication-authors">
-              <!-- Paper authors -->
-              <span class="author-block">
-                <a href="https://www.linkedin.com/in/gemmacanettarres" target="_blank">Gemma C Tarrés</a><sup>[1]</sup>,</span>
-                <span class="author-block">
-                  <a href="https://research.adobe.com/person/zhe-lin/" target="_blank">Zhe Lin</a><sup>[2]</sup>,</span>
-                  <span class="author-block">
-                    <a href="https://research.adobe.com/person/zhifei-zhang/" target="_blank">Zhifei Zhang</a><sup>[2]</sup>,</span>                    
-                    <span class="author-block">
-                      <a href=https://sites.google.com/site/hezhangsprinter/" target="_blank">He Zhang</a><sup>[2]</sup>,</span>                                          
-                <span class="author-block">
-                  <a href="https://andrewjohngilbert.github.io/" target="_blank">Andrew Gilbert</a><sup>[1]</sup>,</span>
-                <span class="author-block">
-                  <a href="http://personal.ee.surrey.ac.uk/Personal/J.Collomosse/" target="_blank">John Collomosse</a><sup>[1,2]</sup> </span>
-                <span class="author-block">
-                  <a href="https://sites.google.com/view/sooyekim" target="_blank">Soo Ye Kim</a>[2]
-                </span>                  
-                </div>
-
-                <div class="is-size-5 publication-authors">
-                  <span class="author-block">University of Surrey<sup>[1]</sup>, Adobe Resarch<sup>[2]</sup><br><a href="https://cvpr.thecvf.com/Conferences/2025" target="_blank">The IEEE/CVF Conference on Computer Vision and Pattern Recognition 2025</a></span>
-              
-                </div>
-
-                  <div class="column has-text-centered">
-                    <div class="publication-links">
-                         <!-- Paper PDF link -->
-                      <span class="link-block">
-                        <a href="https://andrewjohngilbert.github.io/multitwine/assets/Mutitwine_Paper.pdf" target="_blank"
-                        class="external-link button is-normal is-rounded is-dark">
-                        <span class="icon">
-                          <i class="fas fa-file-pdf"></i>
-                        </span>
-                        <span>Paper</span>
-                      </a>
-                    </span>
-
-                       <!-- Arxiv PDF link -->
-                       <span class="link-block">
-                        <a href="https://arxiv.org/abs/2502.05165" target="_blank"
-                        class="external-link button is-normal is-rounded is-dark">
-                        <span class="icon">
-                          <i class="fas fa-file-pdf"></i>
-                        </span>
-                        <span>Arxiv</span>
-                      </a>
-                    </span>
-
-                    <!-- Poster PDF link -->
-                     
-                   <span class="link-block">
-                      <a href="assets/MutitwinePoster.pdf" target="_blank"
-                      class="external-link button is-normal is-rounded is-dark">
-                      <span class="icon">
-                        <i class="fas fa-file-pdf"></i>
-                      </span>
-                      <span>Poster</span>
-                    </a>
-                  </span>
-                  
-
-              
-
-                
-            </div>
-          </div>
-        </div>
+  <main>
+  <header class="project-header">
+    <div class="container">
+      <h1 class="publication-title">Multitwine: Multi-Object Compositing with Text and Layout Control</h1>
+      <div class="publication-authors">
+        <span class="author-block"><a href="https://www.linkedin.com/in/gemmacanettarres" target="_blank" rel="noopener">Gemma C Tarrés</a><sup>1</sup>,</span>
+        <span class="author-block"><a href="https://research.adobe.com/person/zhe-lin/" target="_blank" rel="noopener">Zhe Lin</a><sup>2</sup>,</span>
+        <span class="author-block"><a href="https://research.adobe.com/person/zhifei-zhang/" target="_blank" rel="noopener">Zhifei Zhang</a><sup>2</sup>,</span>
+        <span class="author-block"><a href="https://sites.google.com/site/hezhangsprinter/" target="_blank" rel="noopener">He Zhang</a><sup>2</sup>,</span>
+        <span class="author-block"><a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a><sup>1</sup>,</span>
+        <span class="author-block"><a href="https://www.surrey.ac.uk/people/john-collomosse" target="_blank" rel="noopener">John Collomosse</a><sup>1,2</sup>,</span>
+        <span class="author-block"><a href="https://sites.google.com/view/sooyekim" target="_blank" rel="noopener">Soo Ye Kim</a><sup>2</sup></span>
+      </div>
+      <div class="affiliations">
+        <span><sup>1</sup> University of Surrey</span>
+        <span><sup>2</sup> Adobe Research</span>
+      </div>
+      <p class="venue"><a href="https://cvpr.thecvf.com/Conferences/2025" target="_blank" rel="noopener">IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2025</a></p>
+      <div class="publication-links">
+        <a class="button" href="assets/Mutitwine_Paper.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></span><span>Paper</span></a>
+        <a class="button" href="https://arxiv.org/abs/2502.05165" target="_blank" rel="noopener"><span class="icon"><i class="ai ai-arxiv" aria-hidden="true"></i></span><span>arXiv</span></a>
+        <a class="button" href="assets/MutitwinePoster.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-image" aria-hidden="true"></i></span><span>Poster</span></a>
       </div>
     </div>
-  </div>
-</section>
+  </header>
 
-
-<!-- Teaser video-->
-<section class="hero teaser">
-  <div class="container is-max-desktop">
+  <section class="section is-tight">
+    <div class="container is-max-desktop">
     <div class="hero-body">
-      <img src="assets/mutitwine_teaser.jpg" alt="Multitwine teaser showcasing multi-object compositing">
-      <h2 class="subtitle has-text-centered">
-        Multitwine leverages RGB and depth map frames for supervised action recognition. Using the S4V network and VideoMamba, it extracts depth features and fuses modalities with Gated Cross-Attention (GCA), achieving robust multi-object compositing.
-      </h2>
+      <img src="assets/mutitwine_teaser.jpg" alt="Multitwine teaser showcasing multi-object compositing" width="2638" height="1297">
+      <p class="figure-caption">Multitwine leverages RGB and depth map frames for supervised action recognition. Using the S4V network and VideoMamba, it extracts depth features and fuses modalities with Gated Cross-Attention (GCA), achieving robust multi-object compositing.</p>
     </div>
   </div>
-</section>
-<!-- End teaser video -->
+  </section>
 
-<!-- Paper abstract -->
-<section class="section hero is-light">
-  <div class="container is-max-desktop">
+  <section class="section is-band" id="abstract">
+    <div class="container is-max-desktop">
     <div class="columns is-centered has-text-centered">
       <div class="column is-four-fifths">
         <h2 class="title is-3">Abstract</h2>
         <div class="content has-text-justified">
           <p>
-        
               Multitwine introduces a generative model for simultaneous multi-object compositing, guided by text and layout. It supports adding multiple objects to a scene, capturing interactions from simple positional relations (e.g., "next to") to complex actions (e.g., "hugging"). The model autonomously generates supporting props when needed (e.g., for "taking a selfie"). By jointly training for compositing and customization, Multitwine achieves state-of-the-art performance in both tasks, offering a versatile solution for text-driven object compositing.
-            
           </p>
         </div>
       </div>
     </div>
   </div>
-</section>
-<!-- End paper abstract -->
+  </section>
 
-<!-- Model overview-->
-<section class="hero teaser">
-  <div class="container is-max-desktop">
+  <section class="section">
+    <div class="container is-max-desktop">
     <div class="hero-body">
       <h2 class="title is-3">Model Architecture</h2>
-      <img src="assets/MultitwineModel.png">
-      <h2 class="subtitle has-text-centered">
-        <p>
+      <img src="assets/MultitwineModel.png" alt="Our model integrates a Stable Diffusion backbone with a U-Net, autoencoder, text encoder, image encoder, and an adaptor" width="1517" height="933" loading="lazy">
+      <p class="figure-caption is-long"><p>
           Our model integrates a Stable Diffusion backbone with a U-Net, autoencoder, text encoder, image encoder, and an adaptor. It combines text and image embeddings to create a multimodal representation, enabling seamless multi-object compositing with layout and background harmonization.
-</p>
-      </h2>
+</p></p>
     </div>
   </div>
-</section>
-<!-- End Model overview -->
+  </section>
 
-<!-- Results 1-->
-<section class="hero teaser">
-  <div class="container is-max-desktop">
+  <section class="section is-band">
+    <div class="container is-max-desktop">
     <div class="hero-body">
       <h2 class="title is-3">Comparison to Generative Object Compositing Models</h2>
-      <img src="assets/Multitwinebaselinescomp.jpg">
-      <h2 class="subtitle has-text-centered">
-        <p>Multitwine outperforms recent generative object compositing models by enabling simultaneous multi-object compositing. This approach ensures cohesive harmonization, captures complex interactions (e.g., reposing), and autonomously adds elements for realism.</p>
-      </h2>
+      <img src="assets/Multitwinebaselinescomp.jpg" alt="Multitwine outperforms recent generative object compositing models by enabling simultaneous multi-object compositing" width="4143" height="3717" loading="lazy">
+      <p class="figure-caption"><p>Multitwine outperforms recent generative object compositing models by enabling simultaneous multi-object compositing. This approach ensures cohesive harmonization, captures complex interactions (e.g., reposing), and autonomously adds elements for realism.</p></p>
     </div>
   </div>
-</section>
-<!-- End Results 1 -->
+  </section>
 
-<!-- Results 2-->
-<section class="hero teaser">
-  <div class="container is-max-desktop">
+  <section class="section">
+    <div class="container is-max-desktop">
     <div class="hero-body">
       <h2 class="title is-3">Comparison to Customization Models</h2>
-      <img src="assets/MultitwineResults2.jpg">
-      <h2 class="subtitle has-text-centered">
-        <p>Our primary task is Object Compositing, but we also train for Subject-Driven Generation as an auxiliary
+      <img src="assets/MultitwineResults2.jpg" alt="Our primary task is Object Compositing, but we also train for Subject-Driven Generation as an auxiliary task for achieving a better balance between text and…" width="2603" height="2695" loading="lazy">
+      <p class="figure-caption is-long"><p>Our primary task is Object Compositing, but we also train for Subject-Driven Generation as an auxiliary
           task for achieving a better balance between text and image alignment in the compositing task. As a side
           effect, our model is also able to perform Multi-Entity Subject-Driven Generation, achieving comparable
-          performance to state-of-the-art customization models. </p>
-      </h2>
+          performance to state-of-the-art customization models. </p></p>
     </div>
   </div>
-</section>
-<!-- End Results 2 -->
+  </section>
 
-<!-- Applications-->
-<section class="hero teaser">
-  <div class="container is-max-desktop">
+  <section class="section is-band">
+    <div class="container is-max-desktop">
     <div class="hero-body">
       <h2 class="title is-3">Applications</h2>
-      <img src="assets/MultitwineApplications.jpg">
-      <h2 class="subtitle has-text-centered">
-        <p>Multitwine demonstrates emerging capabilities, including:
+      <img src="assets/MultitwineApplications.jpg" alt="Multitwine demonstrates emerging capabilities, including: Multi-Object Generation: Compositing multiple objects simultaneously with cohesive interactions" width="1789" height="1276" loading="lazy">
+      <p class="figure-caption is-long"><p>Multitwine demonstrates emerging capabilities, including:
           <b>Multi-Object Generation:</b> Compositing multiple objects simultaneously with cohesive interactions.
-          <b>Subject-Driven Inpainting:</b> Seamlessly completing scenes by generating and integrating additional objects guided by text and layout.</p>
-      </h2>
+          <b>Subject-Driven Inpainting:</b> Seamlessly completing scenes by generating and integrating additional objects guided by text and layout.</p></p>
     </div>
   </div>
-</section>
-<!-- End Applications -->
+  </section>
 
-
-
-
-
-<!-- Paper poster -->
-
-  <section class="hero is-small is-light">
-  <div class="hero-body">
+  <section class="section" id="poster">
     <div class="container">
-      <h2 class="title">Poster</h2>
-
-      <iframe  src="assets/MutitwinePoster.pdf" width="100%" height="1000">
-          </iframe>
-        
+      <h2 class="title is-3">Poster</h2>
+      <iframe class="document-embed" src="assets/MutitwinePoster.pdf" title="Poster: Multitwine: Multi-Object Compositing with Text and Layout Control" loading="lazy"></iframe>
+      <div class="publication-links">
+        <a class="button" href="assets/MutitwinePoster.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></span><span>Open the poster</span></a>
       </div>
     </div>
   </section>
 
-<!--End paper poster -->
-
-
-<!--BibTex citation -->
-  <section class="section" id="BibTeX">
-    <div class="container is-max-desktop content">
-      <h2 class="title">BibTeX</h2>
-      <pre><code>@inproceedings{Tarrés:Multitwine:CVPR:2025,
+  <section class="section is-band" id="BibTeX">
+    <div class="container">
+      <h2 class="title is-3">BibTeX</h2>
+      <div class="bibtex-wrap">
+        <div class="bibtex-tools"><button class="button is-small copy-button" type="button" data-copy-bibtex>Copy BibTeX</button></div>
+        <pre><code id="bibtex">@inproceedings{Tarrés:Multitwine:CVPR:2025,
         AUTHOR =  "Tarrés, Gemma C and Lin, Zhe and Zhang, Zhifei and Zhang, He and Gilbert, Andrew and  Collomosse, John and Kim, Soo Ye",
         TITLE = "Multitwine: Multi-Object Compositing with Text and Layout Control",
         BOOKTITLE = "The IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR'25)",
         YEAR = "2025",
         }</code></pre>
-    </div>
-</section>
-<!--End BibTex citation -->
-
-
-  <footer class="footer">
-  <div class="container">
-    <div class="columns is-centered">
-      <div class="column is-8">
-        <div class="content">
-
-          <p>
-            <strong>Multitwine: Multi-Object Compositing with Text and Layout Control</strong> by  <a href="https://www.linkedin.com/in/gemmacanettarres" target="_blank">Gemma C Tarrés</a>, <a href="https://andrewjohngilbert.github.io/" target="_blank">Andrew Gilbert</a>, <a href="https://research.adobe.com/person/zhe-lin/" target="_blank">Zhe Lin</a>, <a href="https://research.adobe.com/person/zhifei-zhang/" target="_blank">Zhifei Zhang</a>, <a href="https://sites.google.com/site/hezhangsprinter/" target="_blank">He Zhang</a>, <a href="http://personal.ee.surrey.ac.uk/Personal/J.Collomosse/" target="_blank">John Collomosse</a>, and <a href="https://sites.google.com/view/sooyekim" target="_blank">Soo Ye Kim</a>.
-            <br>
-            <br>
-            <br>
-            This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a>, adapted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page. Feel free to reuse this template, but please include a link back to this page. <br> Licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
-
-          </p>
-
-        </div>
       </div>
     </div>
-  </div>
-</footer>
+  </section>
+  </main>
 
-<!-- Statcounter tracking code -->
-  
-<!-- You can add a tracker to track page visits by creating an account at statcounter.com -->
+  <footer class="footer">
+    <p>Part of the research of <a href="https://andrewjohngilbert.github.io/">Dr Andrew Gilbert</a>, University of Surrey. See <a href="https://andrewjohngilbert.github.io/publications/">all publications</a>.</p>
+    <p class="share">Share this page:
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fandrewjohngilbert.github.io%2Fmultitwine%2F" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fandrewjohngilbert.github.io%2Fmultitwine%2F&amp;text=Multitwine%3A%20Multi-Object%20Compositing%20with%20Text%20and%20Layout%20Control" target="_blank" rel="noopener">X</a> ·
+      <button type="button" data-copy-link>Copy link</button>
+    </p>
+    <p>Built with the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank" rel="noopener">Academic Project Page Template</a>, adopted from <a href="https://nerfies.github.io" target="_blank" rel="noopener">Nerfies</a>. Licensed under <a rel="license noopener" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>.</p>
+  </footer>
 
-    <!-- End of Statcounter Code -->
-
-  </body>
-  </html>
+</body>
+</html>

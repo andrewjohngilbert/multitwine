@@ -23,13 +23,13 @@
   <meta property="og:url" content="https://andrewjohngilbert.github.io/multitwine/">
   <meta property="og:title" content="Multitwine: Multi-Object Compositing with Text and Layout Control">
   <meta property="og:description" content="Multitwine is the first generative model for simultaneous multi-object compositing, guided by text and layout. It enables complex interactions and autonomous prop generation for realistic scenes.">
-  <meta property="og:image" content="https://andrewjohngilbert.github.io/multitwine/assets/mutitwine_teaser.jpg">
-  <meta property="og:image:width" content="2638">
-  <meta property="og:image:height" content="1297">
+  <meta property="og:image" content="https://andrewjohngilbert.github.io/multitwine/assets/web/mutitwine_teaser.jpg">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="944">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Multitwine: Multi-Object Compositing with Text and Layout Control">
   <meta name="twitter:description" content="Multitwine is the first generative model for simultaneous multi-object compositing, guided by text and layout. It enables complex interactions and autonomous prop generation for realistic scenes.">
-  <meta name="twitter:image" content="https://andrewjohngilbert.github.io/multitwine/assets/mutitwine_teaser.jpg">
+  <meta name="twitter:image" content="https://andrewjohngilbert.github.io/multitwine/assets/web/mutitwine_teaser.jpg">
 
   <!-- Google Scholar -->
   <meta name="citation_title" content="Multitwine: Multi-Object Compositing with Text and Layout Control">
@@ -135,7 +135,7 @@
   <section class="section is-tight">
     <div class="container is-max-desktop">
     <div class="hero-body">
-      <img src="assets/mutitwine_teaser.jpg" alt="Multitwine teaser showcasing multi-object compositing" width="2638" height="1297">
+      <a href="assets/mutitwine_teaser.jpg" target="_blank" rel="noopener" title="Open the full-size figure"><img src="assets/web/mutitwine_teaser.jpg" alt="Multitwine teaser showcasing multi-object compositing" width="1920" height="944"></a>
       <p class="figure-caption">Multitwine leverages RGB and depth map frames for supervised action recognition. Using the S4V network and VideoMamba, it extracts depth features and fuses modalities with Gated Cross-Attention (GCA), achieving robust multi-object compositing.</p>
     </div>
   </div>
@@ -160,7 +160,7 @@
     <div class="container is-max-desktop">
     <div class="hero-body">
       <h2 class="title is-3">Model Architecture</h2>
-      <img src="assets/MultitwineModel.png" alt="Our model integrates a Stable Diffusion backbone with a U-Net, autoencoder, text encoder, image encoder, and an adaptor" width="1517" height="933" loading="lazy">
+      <a href="assets/MultitwineModel.png" target="_blank" rel="noopener" title="Open the full-size figure"><img src="assets/web/MultitwineModel.jpg" alt="Our model integrates a Stable Diffusion backbone with a U-Net, autoencoder, text encoder, image encoder, and an adaptor" width="1517" height="933" loading="lazy"></a>
       <p class="figure-caption is-long"><p>
           Our model integrates a Stable Diffusion backbone with a U-Net, autoencoder, text encoder, image encoder, and an adaptor. It combines text and image embeddings to create a multimodal representation, enabling seamless multi-object compositing with layout and background harmonization.
 </p></p>
@@ -172,7 +172,7 @@
     <div class="container is-max-desktop">
     <div class="hero-body">
       <h2 class="title is-3">Comparison to Generative Object Compositing Models</h2>
-      <img src="assets/Multitwinebaselinescomp.jpg" alt="Multitwine outperforms recent generative object compositing models by enabling simultaneous multi-object compositing" width="4143" height="3717" loading="lazy">
+      <a href="assets/Multitwinebaselinescomp.jpg" target="_blank" rel="noopener" title="Open the full-size figure"><img src="assets/web/Multitwinebaselinescomp.jpg" alt="Multitwine outperforms recent generative object compositing models by enabling simultaneous multi-object compositing" width="1920" height="1722" loading="lazy"></a>
       <p class="figure-caption"><p>Multitwine outperforms recent generative object compositing models by enabling simultaneous multi-object compositing. This approach ensures cohesive harmonization, captures complex interactions (e.g., reposing), and autonomously adds elements for realism.</p></p>
     </div>
   </div>
@@ -182,7 +182,7 @@
     <div class="container is-max-desktop">
     <div class="hero-body">
       <h2 class="title is-3">Comparison to Customization Models</h2>
-      <img src="assets/MultitwineResults2.jpg" alt="Our primary task is Object Compositing, but we also train for Subject-Driven Generation as an auxiliary task for achieving a better balance between text and…" width="2603" height="2695" loading="lazy">
+      <a href="assets/MultitwineResults2.jpg" target="_blank" rel="noopener" title="Open the full-size figure"><img src="assets/web/MultitwineResults2.jpg" alt="Our primary task is Object Compositing, but we also train for Subject-Driven Generation as an auxiliary task for achieving a better balance between text and…" width="1920" height="1988" loading="lazy"></a>
       <p class="figure-caption is-long"><p>Our primary task is Object Compositing, but we also train for Subject-Driven Generation as an auxiliary
           task for achieving a better balance between text and image alignment in the compositing task. As a side
           effect, our model is also able to perform Multi-Entity Subject-Driven Generation, achieving comparable
